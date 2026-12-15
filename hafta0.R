@@ -5,7 +5,7 @@ y<-5 # y'e değer atar.
 y
 z<-x*y # z'ye x*y'nin değerini atar.
 z
-l<-c(0:10) # 0 ve 10 dahil 0'dan 10'a kadar değerleri atar.
+l<-c(0:10) # 0 ve 10 dahil 0'dan 10'a kadar değerleri atar. 'c'-> combine komutu
 l
 
 sayilar<- c(5,4.878372,9,7) # sayilar değişkenine vektör/liste atar.
